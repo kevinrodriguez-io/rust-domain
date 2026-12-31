@@ -109,12 +109,12 @@ skills-ref validate .agents/skills/rust-domain
 
 ## Copyright
 
-Copyright 2026 [Kevin Rodriguez](https://github.com/kevinrodriguez-io)
+Copyright 2026 [Stackoverthought](https://github.com/kevinrodriguez-io)
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
 
 ## Attribution
 
-**rust-domain** is written by [Kevin Rodriguez](https://github.com/kevinrodriguez-io).
+**rust-domain** is written by [Stackoverthought](https://github.com/kevinrodriguez-io).
 
 Version pins were checked against the projects they name: [UniFFI](https://github.com/mozilla/uniffi-rs), the Rust crate index, the npm registry, Google's Android and Firebase docs, and Apple's Xcode requirements. Those projects remain under their own licenses. This skill does not relicense them.
